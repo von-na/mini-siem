@@ -1,0 +1,16 @@
+[project]
+name = "mini-siem"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "pyarrow",
+    "plotly",
+    "scikit-learn",
+    "streamlit",
+    "jupyterlab",
+    "ipykernel",
+    "pycountry",
+    "tldextract",
+]

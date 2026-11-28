@@ -1,0 +1,39 @@
+{
+  "fw_traffic": [
+    "log_bytes_sent",
+    "log_bytes_received",
+    "log_upload_ratio"
+  ],
+  "fw_full": [
+    "log_bytes_sent",
+    "log_bytes_received",
+    "log_upload_ratio",
+    "is_udp",
+    "is_deny",
+    "port_22",
+    "port_25",
+    "port_53",
+    "port_80",
+    "port_110",
+    "port_143",
+    "port_443",
+    "port_445",
+    "port_3306",
+    "port_3389",
+    "port_8080",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "dns": [
+    "length",
+    "labels",
+    "name_entropy",
+    "first_label_length",
+    "first_label_entropy",
+    "digit_ratio",
+    "is_txt",
+    "is_nxdomain",
+    "hour_sin",
+    "hour_cos"
+  ]
+}
