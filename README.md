@@ -5,8 +5,8 @@ It analyzes firewall and DNS logs using EDA, clustering (K-Means, HDBSCAN) and a
  
 ## Run
  
-Requires [uv](https://docs.astral.sh/uv/). Put `firewall.csv` and `dns.csv` in `data/`.
-Run these commands from the project root.
+Requires [uv](https://docs.astral.sh/uv/).
+Clone the repo and run these commands from the project root.
  
 1. Install dependencies:
 ```bash
